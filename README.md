@@ -37,6 +37,8 @@ Cozy and compact badges for KillenCraft Minecraft mods, in the [Devin's Badges](
 |                                | Compact | `compact/works-with/outcrop`           |
 | Works with Strength In Numbers | Cozy    | `cozy/works-with/strengthinnumbers`    |
 |                                | Compact | `compact/works-with/strengthinnumbers` |
+| Works with Sure Footing        | Cozy    | `cozy/works-with/surefooting`          |
+|                                | Compact | `compact/works-with/surefooting`       |
 | Works with TrailWright         | Cozy    | `cozy/works-with/trailwright`          |
 |                                | Compact | `compact/works-with/trailwright`       |
 
