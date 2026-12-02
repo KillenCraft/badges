@@ -13,18 +13,32 @@ Cozy and compact badges for KillenCraft Minecraft mods, in the [Devin's Badges](
 
 ## Available badges
 
-| Badge                   | Style   | Path                        |
-| ----------------------- | ------- | --------------------------- |
-| Supported: Forge        | Cozy    | `cozy/supported/forge`      |
-|                         | Compact | `compact/supported/forge`   |
-| Supported: Fabric       | Cozy    | `cozy/supported/fabric`     |
-|                         | Compact | `compact/supported/fabric`  |
-| Requires Stope          | Cozy    | `cozy/requires/stope`       |
-|                         | Compact | `compact/requires/stope`    |
-| Report issues on GitHub | Cozy    | `cozy/support/issues`       |
-|                         | Compact | `compact/support/issues`    |
-| KillenCraft             | Cozy    | `cozy/brand/killencraft`    |
-|                         | Compact | `compact/brand/killencraft` |
+| Badge                          | Style   | Path                                   |
+| ------------------------------ | ------- | -------------------------------------- |
+| Supported: Forge               | Cozy    | `cozy/supported/forge`                 |
+|                                | Compact | `compact/supported/forge`              |
+| Supported: Fabric              | Cozy    | `cozy/supported/fabric`                |
+|                                | Compact | `compact/supported/fabric`             |
+| Built on Stope                 | Cozy    | `cozy/requires/stope`                  |
+|                                | Compact | `compact/requires/stope`               |
+| Report issues on GitHub        | Cozy    | `cozy/support/issues`                  |
+|                                | Compact | `compact/support/issues`               |
+| KillenCraft                    | Cozy    | `cozy/brand/killencraft`               |
+|                                | Compact | `compact/brand/killencraft`            |
+| Works with Ancient Trees       | Cozy    | `cozy/works-with/ancienttrees`         |
+|                                | Compact | `compact/works-with/ancienttrees`      |
+| Works with Beneficiate         | Cozy    | `cozy/works-with/beneficiate`          |
+|                                | Compact | `compact/works-with/beneficiate`       |
+| Works with Delvers Tally       | Cozy    | `cozy/works-with/delverstally`         |
+|                                | Compact | `compact/works-with/delverstally`      |
+| Works with Elsewood            | Cozy    | `cozy/works-with/elsewood`             |
+|                                | Compact | `compact/works-with/elsewood`          |
+| Works with Outcrops            | Cozy    | `cozy/works-with/outcrops`             |
+|                                | Compact | `compact/works-with/outcrops`          |
+| Works with Strength In Numbers | Cozy    | `cozy/works-with/strengthinnumbers`    |
+|                                | Compact | `compact/works-with/strengthinnumbers` |
+| Works with Trailwright         | Cozy    | `cozy/works-with/trailwright`          |
+|                                | Compact | `compact/works-with/trailwright`       |
 
 Every badge comes in two formats:
 
@@ -52,14 +66,14 @@ If your mod depends on [Stope](https://www.curseforge.com/minecraft/mc-mods/stop
   ><img
     alt="Requires Stope"
     height="64"
-    src="https://cdn.jsdelivr.net/gh/KillenCraft/badges@1/assets/cozy/requires/stope.png"
+    src="https://cdn.jsdelivr.net/gh/KillenCraft/badges@1.2/assets/cozy/requires/stope.png"
 /></a>
 ```
 
 **Markdown (GitHub, Modrinth):**
 
 ```markdown
-[![Requires Stope](https://cdn.jsdelivr.net/gh/KillenCraft/badges@1/assets/cozy/requires/stope_vector.svg)](https://www.curseforge.com/minecraft/mc-mods/stope)
+[![Requires Stope](https://cdn.jsdelivr.net/gh/KillenCraft/badges@1.2/assets/cozy/requires/stope_vector.svg)](https://www.curseforge.com/minecraft/mc-mods/stope)
 ```
 
 Stope is required on both Forge and Fabric. If your mod also needs Fabric API, say "Fabric only" next to that badge so players don't mix up the two.
