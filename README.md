@@ -29,15 +29,15 @@ Cozy and compact badges for KillenCraft Minecraft mods, in the [Devin's Badges](
 |                                | Compact | `compact/works-with/ancienttrees`      |
 | Works with Beneficiate         | Cozy    | `cozy/works-with/beneficiate`          |
 |                                | Compact | `compact/works-with/beneficiate`       |
-| Works with Delvers Tally       | Cozy    | `cozy/works-with/delverstally`         |
+| Works with Delver's Tally      | Cozy    | `cozy/works-with/delverstally`         |
 |                                | Compact | `compact/works-with/delverstally`      |
 | Works with Elsewood            | Cozy    | `cozy/works-with/elsewood`             |
 |                                | Compact | `compact/works-with/elsewood`          |
-| Works with Outcrops            | Cozy    | `cozy/works-with/outcrops`             |
-|                                | Compact | `compact/works-with/outcrops`          |
+| Works with Outcrop             | Cozy    | `cozy/works-with/outcrop`              |
+|                                | Compact | `compact/works-with/outcrop`           |
 | Works with Strength In Numbers | Cozy    | `cozy/works-with/strengthinnumbers`    |
 |                                | Compact | `compact/works-with/strengthinnumbers` |
-| Works with Trailwright         | Cozy    | `cozy/works-with/trailwright`          |
+| Works with TrailWright         | Cozy    | `cozy/works-with/trailwright`          |
 |                                | Compact | `compact/works-with/trailwright`       |
 
 Every badge comes in two formats:
@@ -59,21 +59,16 @@ https://cdn.jsdelivr.net/gh/KillenCraft/badges@1/assets/<style>/<category>/<name
 
 If your mod depends on [Stope](https://www.curseforge.com/minecraft/mc-mods/stope), you're welcome to use this badge on your own page.
 
-**HTML (CurseForge):**
-
-```html
-<a href="https://www.curseforge.com/minecraft/mc-mods/stope"
-  ><img
-    alt="Requires Stope"
-    height="64"
-    src="https://cdn.jsdelivr.net/gh/KillenCraft/badges@1.2/assets/cozy/requires/stope.png"
-/></a>
-```
-
-**Markdown (GitHub, Modrinth):**
+**Raster (CurseForge):**
 
 ```markdown
-[![Requires Stope](https://cdn.jsdelivr.net/gh/KillenCraft/badges@1.2/assets/cozy/requires/stope_vector.svg)](https://www.curseforge.com/minecraft/mc-mods/stope)
+[![Built on Stope](https://cdn.jsdelivr.net/gh/KillenCraft/badges@1/assets/cozy/requires/stope.png)](https://www.curseforge.com/minecraft/mc-mods/stope)
+```
+
+**Vector (GitHub, Modrinth):**
+
+```markdown
+[![Requires Stope](https://cdn.jsdelivr.net/gh/KillenCraft/badges@1/assets/cozy/requires/stope_vector.svg)](https://www.curseforge.com/minecraft/mc-mods/stope)
 ```
 
 Stope is required on both Forge and Fabric. If your mod also needs Fabric API, say "Fabric only" next to that badge so players don't mix up the two.
