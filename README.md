@@ -33,6 +33,8 @@ Cozy and compact badges for KillenCraft Minecraft mods, in the [Devin's Badges](
 |                                | Compact | `compact/works-with/delverstally`      |
 | Works with Elsewood            | Cozy    | `cozy/works-with/elsewood`             |
 |                                | Compact | `compact/works-with/elsewood`          |
+| Works with Munroe              | Cozy    | `cozy/works-with/munroe`               |
+|                                | Compact | `compact/works-with/munroe`            |
 | Works with Outcrop             | Cozy    | `cozy/works-with/outcrop`              |
 |                                | Compact | `compact/works-with/outcrop`           |
 | Works with Strength In Numbers | Cozy    | `cozy/works-with/strengthinnumbers`    |
