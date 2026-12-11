@@ -29,6 +29,8 @@ Cozy and compact badges for KillenCraft Minecraft mods, in the [Devin's Badges](
 |                                | Compact | `compact/works-with/ancienttrees`      |
 | Works with Beneficiate         | Cozy    | `cozy/works-with/beneficiate`          |
 |                                | Compact | `compact/works-with/beneficiate`       |
+| Works with Commonplace         | Cozy    | `cozy/works-with/commonplace`          |
+|                                | Compact | `compact/works-with/commonplace`       |
 | Works with Delver's Tally      | Cozy    | `cozy/works-with/delverstally`         |
 |                                | Compact | `compact/works-with/delverstally`      |
 | Works with Elsewood            | Cozy    | `cozy/works-with/elsewood`             |
