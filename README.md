@@ -43,6 +43,8 @@ Cozy and compact badges for KillenCraft Minecraft mods, in the [Devin's Badges](
 |                                | Compact | `compact/works-with/strengthinnumbers` |
 | Works with Sure Footing        | Cozy    | `cozy/works-with/surefooting`          |
 |                                | Compact | `compact/works-with/surefooting`       |
+| Works with Telltale Signs      | Cozy    | `cozy/works-with/telltale`             |
+|                                | Compact | `compact/works-with/telltale`          |
 | Works with TrailWright         | Cozy    | `cozy/works-with/trailwright`          |
 |                                | Compact | `compact/works-with/trailwright`       |
 | Works with Upcast              | Cozy    | `cozy/works-with/upcast`               |
