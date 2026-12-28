@@ -55,6 +55,8 @@ Cozy and compact badges for KillenCraft Minecraft mods, in the [Devin's Badges](
 |                                | Compact | `compact/works-with/trailwright`       |
 | Works with Upcast              | Cozy    | `cozy/works-with/upcast`               |
 |                                | Compact | `compact/works-with/upcast`            |
+| Works with Why Not?            | Cozy    | `cozy/works-with/whynot`               |
+|                                | Compact | `compact/works-with/whynot`            |
 
 Every badge comes in two formats:
 
