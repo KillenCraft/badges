@@ -29,6 +29,8 @@ Cozy and compact badges for KillenCraft Minecraft mods, in the [Devin's Badges](
 |                                | Compact | `compact/works-with/ancienttrees`      |
 | Works with Beneficiate         | Cozy    | `cozy/works-with/beneficiate`          |
 |                                | Compact | `compact/works-with/beneficiate`       |
+| Works with But Why Not?        | Cozy    | `cozy/works-with/whynot`               |
+|                                | Compact | `compact/works-with/whynot`            |
 | Works with Commonplace         | Cozy    | `cozy/works-with/commonplace`          |
 |                                | Compact | `compact/works-with/commonplace`       |
 | Works with Delver's Tally      | Cozy    | `cozy/works-with/delverstally`         |
@@ -55,8 +57,6 @@ Cozy and compact badges for KillenCraft Minecraft mods, in the [Devin's Badges](
 |                                | Compact | `compact/works-with/trailwright`       |
 | Works with Upcast              | Cozy    | `cozy/works-with/upcast`               |
 |                                | Compact | `compact/works-with/upcast`            |
-| Works with Why Not?            | Cozy    | `cozy/works-with/whynot`               |
-|                                | Compact | `compact/works-with/whynot`            |
 
 Every badge comes in two formats:
 
